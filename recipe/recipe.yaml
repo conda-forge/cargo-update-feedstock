@@ -1,5 +1,5 @@
 context:
-  version: "22.1.1"
+  version: "22.1.6"
 
 package:
   name: cargo-update
@@ -7,10 +7,10 @@ package:
 
 source:
   url: https://github.com/nabijaczleweli/cargo-update/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 570d009f6ddd83d54ea478b63f369e08617feddb7119a9cb1d5c6a050d213c28
+  sha256: 960d21389111e404073eb7ca049a45c8867dbe867fe7a29a8f6c7c3b88907642
 
 build:
-  number: 1
+  number: 0
   script:
     env:
       AWS_LC_SYS_CMAKE_BUILDER: ${{ "1" if win else "0" }} # force CMake builder for `aws-lc-sys` native C/C++ code on Windows

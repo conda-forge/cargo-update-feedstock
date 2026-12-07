@@ -1,5 +1,5 @@
 context:
-  version: "22.1.6"
+  version: "22.1.7"
 
 package:
   name: cargo-update
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/nabijaczleweli/cargo-update/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 960d21389111e404073eb7ca049a45c8867dbe867fe7a29a8f6c7c3b88907642
+  sha256: 4b660af764afb26fbb31f2a74d2ef353dda810ba629c421c0ace3ff693bc4fec
 
 build:
   number: 0
